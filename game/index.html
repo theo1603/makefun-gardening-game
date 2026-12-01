@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunpetal Acres — a gardening game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #1d2b1a; height: 100%; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #game { width: 1280px; height: 720px; display: block; background: #8ec97a;
+          box-shadow: 0 0 60px rgba(0,0,0,.55); border-radius: 6px; cursor: default; }
+  #load-error { position: fixed; left: 8px; bottom: 8px; color: #ffd2d2;
+          font: 13px monospace; white-space: pre-wrap; max-width: 90vw; z-index: 9; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<div id="load-error"></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
